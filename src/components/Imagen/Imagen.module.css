@@ -1,0 +1,13 @@
+.imagenContainer {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.imagen {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+}

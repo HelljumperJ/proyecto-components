@@ -1,0 +1,8 @@
+.titulo {
+  color: #000000; /* Negro */
+  text-align: justify; /* Alineado justificado */
+  font-size: 24px; /* Tamaño de fuente grande */
+  font-weight: bold; /* Negrita */
+  margin: 20px 20px 10px; /* Espaciado alrededor */
+  line-height: 1.4;
+}
